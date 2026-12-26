@@ -1,8 +1,8 @@
 import * as XLSX from 'xlsx';
 import type { ExamRecord, ExamMetadata, PersonalRecord } from '../types';
 
-const URL_PERSONAL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vTrKyssGrBF69UdCUULbIQDN2DzHQuB8Dz0Dh8zNy3VWLvrESD1hlKNZ3AMMqwYKufcEd2ZGdVgfHpg/pub?output=xlsx';
-const URL_DATA = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQCJhNPq2aP810i1ImC_dwin3aw4nombiCFJriN1U56ACjV5y_WLFbdXJHy6To2LMd6URNggBwqjqEz/pub?output=xlsx';
+const URL_PERSONAL = '/api/personal';
+const URL_DATA = '/api/data';
 
 const CACHE_KEY = 'exam_checker_cache_v3';
 const CACHE_DURATION = 5 * 60 * 1000; // 5 minutes
